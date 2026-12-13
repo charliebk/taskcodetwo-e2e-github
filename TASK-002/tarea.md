@@ -7,17 +7,17 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: null
-estado: "planificada"
+estado: "en-curso"
 motivo: null
 plan_aprobado: false
 rama: "feature/task-002-alta-a-1797147784-46152"
-asignado_a: null
+asignado_a: {id: 11063961, login: "charliebk"}
 roles:
   diseno: {modelo: null, skills: [], regla: null}
   implementacion: {modelo: "sonnet", skills: [], regla: null}
   revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
 estimacion:
-  calculada: "2026-12-13T07:43:12Z"
+  calculada: "2026-12-13T07:43:31Z"
   nivel: "sin-datos"
   n: 0
   por_fase: null
@@ -50,3 +50,4 @@ dependencias: []
 
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
+| 2026-12-13T07:43:31Z | start | manual | agente | 0.0.0 |

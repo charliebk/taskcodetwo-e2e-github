@@ -14,12 +14,14 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
-- **En marcha:** ninguna
-- **Listas para empezar:** TASK-001, TASK-002, TASK-003, TASK-004
+- **En marcha:** TASK-002 (en curso)
+- **Listas para empezar:** TASK-001, TASK-003, TASK-004
 
 ## En curso
 
-Ninguna.
+| Tarea | Título | Con quién | Hito | Depende de |
+|---|---|---|---|---|
+| TASK-002 | Alta a 1797147784-46152 | @charliebk | H0 | — |
 
 ## En revisión
 
@@ -32,17 +34,18 @@ Ninguna.
 | Paso | Tarea | Título | Depende de | Estado | Con quién |
 |---|---|---|---|---|---|
 | 1 | TASK-001 | Semilla 1797147784-46152 | — | lista para empezar | — |
-| 2 | TASK-002 | Alta a 1797147784-46152 | — | lista para empezar | — |
+| 2 | TASK-002 | Alta a 1797147784-46152 | — | en curso | @charliebk |
 | 3 | TASK-003 | Alta b 1797147784-46152 | — | lista para empezar | — |
 | 4 | TASK-004 | Alta c 1797147784-46152 | — | lista para empezar | — |
 
 ```mermaid
 flowchart TD
   T001["TASK-001 · Semilla 1797147784-46152"]:::lista
-  T002["TASK-002 · Alta a 1797147784-46152"]:::lista
+  T002["TASK-002 · Alta a 1797147784-46152"]:::marcha
   T003["TASK-003 · Alta b 1797147784-46152"]:::lista
   T004["TASK-004 · Alta c 1797147784-46152"]:::lista
   classDef lista fill:#d4f7d4,stroke:#2e7d32
+  classDef marcha fill:#d6e9ff,stroke:#1565c0
 ```
 
 ## Terminadas
