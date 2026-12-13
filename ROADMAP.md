@@ -15,7 +15,7 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
 - **En marcha:** ninguna
-- **Listas para empezar:** TASK-001
+- **Listas para empezar:** TASK-001, TASK-002
 
 ## En curso
 
@@ -27,15 +27,17 @@ Ninguna.
 
 ## H0 — Primer hito
 
-0 de 1 terminadas.
+0 de 2 terminadas.
 
 | Paso | Tarea | Título | Depende de | Estado | Con quién |
 |---|---|---|---|---|---|
 | 1 | TASK-001 | Semilla 1797147784-46152 | — | lista para empezar | — |
+| 2 | TASK-002 | Alta a 1797147784-46152 | — | lista para empezar | — |
 
 ```mermaid
 flowchart TD
   T001["TASK-001 · Semilla 1797147784-46152"]:::lista
+  T002["TASK-002 · Alta a 1797147784-46152"]:::lista
   classDef lista fill:#d4f7d4,stroke:#2e7d32
 ```
 
