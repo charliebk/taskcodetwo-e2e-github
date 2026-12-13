@@ -44,7 +44,7 @@ Que el enlace de la licencia lleve a LICENSE
 
 ## Resultado
 
-<obligatoria al cerrar: que se hizo, divergencias con el plan, hallazgos no corregidos y por que>
+Se creo LICENSE (MIT) en la raiz y se anadio al README el enlace `Licencia: [LICENSE](LICENSE)`. Comprobado: LICENSE existe y README contiene `](LICENSE)`. No se hizo nada mas: no se valido el enlace en la interfaz de GitHub ni se revisaron otros enlaces del README.
 
 ## Transiciones
 
