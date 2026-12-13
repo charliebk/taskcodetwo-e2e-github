@@ -1,0 +1,52 @@
+---
+formato: 2
+id: "TASK-005"
+titulo: "Corregir el enlace roto del README"
+tipo: "feature"
+sprint: 0
+etiquetas: []
+complejidad: null
+carril: null
+estado: "planificada"
+motivo: null
+plan_aprobado: false
+rama: "feature/task-005-corregir-el-enlace-roto-del-readme"
+asignado_a: null
+roles:
+  diseno: {modelo: null, skills: [], regla: null}
+  implementacion: {modelo: "sonnet", skills: [], regla: null}
+  revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
+estimacion:
+  calculada: "2026-12-13T13:18:22Z"
+  nivel: "sin-datos"
+  n: 0
+  por_fase: null
+  total: null
+  agente: null
+tokens_diseno: null
+tokens_implementacion: null
+tokens_revision: null
+creado: "2026-12-13"
+actualizado: "2026-12-13"
+dependencias: []
+---
+## Objetivo
+
+Que el enlace de la licencia lleve a LICENSE
+
+## Criterios de aceptacion
+
+- [ ] El enlace abre LICENSE
+
+## Escenarios
+
+<opcional: 1. **Dado** <estado>, **cuando** <accion>, **entonces** <resultado>>
+
+## Resultado
+
+<obligatoria al cerrar: que se hizo, divergencias con el plan, hallazgos no corregidos y por que>
+
+## Transiciones
+
+| fecha | fase | modo | decidido_por | version |
+|---|---|---|---|---|
