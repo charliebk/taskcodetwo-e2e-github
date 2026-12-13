@@ -9,7 +9,7 @@ complejidad: null
 carril: "funcionalidad"
 estado: "en-diseno"
 motivo: null
-plan_aprobado: false
+plan_aprobado: true
 rama: "feature/task-005-corregir-el-enlace-roto-del-readme"
 asignado_a: null
 roles:
@@ -51,3 +51,4 @@ Que el enlace de la licencia lleve a LICENSE
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
 | 2026-12-13T13:21:58Z | plan | manual | agente | 0.0.0 |
+| 2026-12-13T13:24:07Z | approve | manual | persona | 0.0.0 |
