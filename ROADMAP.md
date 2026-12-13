@@ -14,7 +14,7 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
-- **En marcha:** TASK-002 (en curso), TASK-005 (en diseño)
+- **En marcha:** TASK-002 (en curso), TASK-005 (en curso)
 - **Listas para empezar:** TASK-001, TASK-003, TASK-004
 
 ## En curso
@@ -22,7 +22,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | Tarea | Título | Con quién | Hito | Depende de |
 |---|---|---|---|---|
 | TASK-002 | Alta a 1797147784-46152 | @charliebk | H0 | — |
-| TASK-005 | Corregir el enlace roto del README | — | H0 | — |
+| TASK-005 | Corregir el enlace roto del README | @charliebk | H0 | — |
 
 ## En revisión
 
@@ -38,7 +38,7 @@ Ninguna.
 | 2 | TASK-002 | Alta a 1797147784-46152 | — | en curso | @charliebk |
 | 3 | TASK-003 | Alta b 1797147784-46152 | — | lista para empezar | — |
 | 4 | TASK-004 | Alta c 1797147784-46152 | — | lista para empezar | — |
-| 5 | TASK-005 | Corregir el enlace roto del README | — | en diseño | — |
+| 5 | TASK-005 | Corregir el enlace roto del README | — | en curso | @charliebk |
 
 ```mermaid
 flowchart TD

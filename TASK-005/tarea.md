@@ -7,17 +7,17 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: "funcionalidad"
-estado: "en-diseno"
+estado: "en-curso"
 motivo: null
 plan_aprobado: true
 rama: "feature/task-005-corregir-el-enlace-roto-del-readme"
-asignado_a: null
+asignado_a: {id: 11063961, login: "charliebk"}
 roles:
   diseno: {modelo: "sonnet", skills: [], regla: null, agentes: ["taskcode-plugin:brainstorm-arquitectura"], reglas: ["M04", "S02"], inventario: "fa84faddcb1e", catalogo: "d9bb852737b6"}
   implementacion: {modelo: "sonnet", skills: [], regla: null, reglas: ["M04"], inventario: "fa84faddcb1e", catalogo: "d9bb852737b6"}
   revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
 estimacion:
-  calculada: "2026-12-13T13:18:22Z"
+  calculada: "2026-12-13T13:24:27Z"
   nivel: "sin-datos"
   n: 0
   por_fase: null
@@ -52,3 +52,4 @@ Que el enlace de la licencia lleve a LICENSE
 |---|---|---|---|---|
 | 2026-12-13T13:21:58Z | plan | manual | agente | 0.0.0 |
 | 2026-12-13T13:24:07Z | approve | manual | persona | 0.0.0 |
+| 2026-12-13T13:24:27Z | start | manual | agente | 0.0.0 |
