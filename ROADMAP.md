@@ -15,7 +15,7 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
 - **En marcha:** TASK-002 (en curso), TASK-005 (en revisión)
-- **Listas para empezar:** TASK-001, TASK-003, TASK-004
+- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901
 
 ## En curso
 
@@ -31,7 +31,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 
 ## H0 — Primer hito
 
-0 de 5 terminadas.
+0 de 6 terminadas.
 
 | Paso | Tarea | Título | Depende de | Estado | Con quién |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | 3 | TASK-003 | Alta b 1797147784-46152 | — | lista para empezar | — |
 | 4 | TASK-004 | Alta c 1797147784-46152 | — | lista para empezar | — |
 | 5 | TASK-005 | Corregir el enlace roto del README | — | en revisión | @charliebk |
+| 6 | TASK-901 | Lote E2E a 1797351977-41540 | — | lista para empezar | — |
 
 ```mermaid
 flowchart TD
@@ -48,6 +49,7 @@ flowchart TD
   T003["TASK-003 · Alta b 1797147784-46152"]:::lista
   T004["TASK-004 · Alta c 1797147784-46152"]:::lista
   T005["TASK-005 · Corregir el enlace roto del README"]:::marcha
+  T901["TASK-901 · Lote E2E a 1797351977-41540"]:::lista
   classDef lista fill:#d4f7d4,stroke:#2e7d32
   classDef marcha fill:#d6e9ff,stroke:#1565c0
 ```
