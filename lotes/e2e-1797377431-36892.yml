@@ -4,3 +4,4 @@ desde: "bdf2f07373293e00ad91080ad4f1b746b8e7f2f1"
 tareas: ["TASK-915","TASK-916","TASK-917","TASK-918"]
 eventos:
   - {"evento":"lanzado","fecha":"2026-12-15T23:30:56Z"}
+  - {"evento":"empezada","fecha":"2026-12-15T23:31:14Z","id":"TASK-915"}
