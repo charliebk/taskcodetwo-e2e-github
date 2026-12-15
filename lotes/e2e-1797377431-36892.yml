@@ -5,3 +5,4 @@ tareas: ["TASK-915","TASK-916","TASK-917","TASK-918"]
 eventos:
   - {"evento":"lanzado","fecha":"2026-12-15T23:30:56Z"}
   - {"evento":"empezada","fecha":"2026-12-15T23:31:14Z","id":"TASK-915"}
+  - {"evento":"integrada","fecha":"2026-12-15T23:34:51Z","id":"TASK-915","sha":"e51ff8791328e920348d20474e0ba028f1b509cb","pr":43}
