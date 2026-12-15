@@ -13,7 +13,7 @@ jobs:
       actions: read
       # F6-6: preparar lee el check revision-ia de la ronda anterior.
       checks: read
-    uses: charliebk/TaskCodeTwo/.github/workflows/revision-ia.yml@a606ecf1db8f4a9212bfe6fa6ecc3f3e1d1864f1
+    uses: charliebk/TaskCodeTwo/.github/workflows/revision-ia.yml@ad81e38c9a111e0ca8c95fed6301646a6ca95e3a
     secrets: inherit
     with:
       verificacion-run: ${{ github.event.workflow_run.id }}
