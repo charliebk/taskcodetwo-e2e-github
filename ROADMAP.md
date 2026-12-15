@@ -15,7 +15,7 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
 - **En marcha:** TASK-002 (en curso), TASK-005 (en revisión)
-- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903
+- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904
 
 ## En curso
 
@@ -31,7 +31,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 
 ## H0 — Primer hito
 
-0 de 8 terminadas.
+0 de 9 terminadas.
 
 | Paso | Tarea | Título | Depende de | Estado | Con quién |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | 6 | TASK-901 | Lote E2E a 1797351977-41540 | — | lista para empezar | — |
 | 7 | TASK-902 | Lote E2E b 1797351977-41540 | — | lista para empezar | — |
 | 8 | TASK-903 | Lote E2E a 1797354245-24548 | — | lista para empezar | — |
+| 9 | TASK-904 | Lote E2E b 1797354245-24548 | — | lista para empezar | — |
 
 ```mermaid
 flowchart TD
@@ -54,6 +55,7 @@ flowchart TD
   T901["TASK-901 · Lote E2E a 1797351977-41540"]:::lista
   T902["TASK-902 · Lote E2E b 1797351977-41540"]:::lista
   T903["TASK-903 · Lote E2E a 1797354245-24548"]:::lista
+  T904["TASK-904 · Lote E2E b 1797354245-24548"]:::lista
   classDef lista fill:#d4f7d4,stroke:#2e7d32
   classDef marcha fill:#d6e9ff,stroke:#1565c0
 ```
