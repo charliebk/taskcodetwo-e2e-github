@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "tarea": "TASK-913",
+  "pr": 42,
+  "sha": "f5b4087207144f9905e226f9e7513351dc0f68b0",
+  "conclusion": "failure",
+  "veredicto": "rojo",
+  "ronda": 1,
+  "criticos": 0,
+  "importantes": 1,
+  "menores": 0,
+  "nuevos": 1,
+  "persisten": 0,
+  "cerrados": 0,
+  "resumen": "**Veredicto: rojo** (conclusion failure). Queda abierto al menos un hallazgo CRITICO o IMPORTANTE aceptado: el check sale en rojo (F6-5).\n\nRonda 1 (completa): 1 nuevos, 0 persisten, 0 cerrados.\n\nAbiertos: 0 CRITICO, 1 IMPORTANTE, 0 MENOR; rechazados: 0; revisoras: 1, incompletas: 0.\n\n| revisora | aceptados | rechazados | respuesta |\n|---|---|---|---|\n| taskcodetwo:code-quality-reviewer | 1 | 0 | valida |\n\nSeleccion y estado de cada revisora:\n\n- revisoras=taskcodetwo:code-quality-reviewer agentes=general-purpose modelo=sonnet modelo-api=claude-sonnet-5-5 reglas=M02,S09,S12 avisos= carril=fix complejidad=trivial informe=rojo informe-de=run-49670149965 ronda=1 modo=completa\n- preparar=success consultar=success\n- taskcodetwo\\:code-quality-reviewer: ok tokens=2+2009; hallazgos ok revisora=taskcodetwo:code-quality-reviewer aceptados=1 rechazados=0 motivos= informe=leido\n",
+  "aceptados": [
+    {
+      "revisora": "taskcodetwo:code-quality-reviewer",
+      "hallazgo": {
+        "id": "V1",
+        "severidad": "IMPORTANTE",
+        "clase": "correccion",
+        "fichero": "scripts/verificar.sh",
+        "linea": 12,
+        "descripcion": "El script termina siempre con exit 1 y escribe un informe rojo fijo (1 test fallido), por lo que el paso tests queda en rojo y la verificacion del PR no puede pasar a verde.",
+        "evidencia": {
+          "tipo": "reproduccion",
+          "paso_rojo": "tests"
+        }
+      },
+      "ronda": 1,
+      "estado": "abierto"
+    }
+  ]
+}
