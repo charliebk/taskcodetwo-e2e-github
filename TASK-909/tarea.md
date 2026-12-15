@@ -44,7 +44,9 @@ Que el README explique en 2-3 lineas como contribuir
 
 ## Resultado
 
-<obligatoria al cerrar: que se hizo, divergencias con el plan, hallazgos no corregidos y por que>
+# Resultado
+
+Se anadio al README la seccion "Como contribuir" de 3 lineas (tc2 new, tc2 guardar, tc2 review). No se anadieron tests: es un cambio de documentacion. No se hizo nada mas.
 
 ## Transiciones
 
