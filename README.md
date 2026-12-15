@@ -9,3 +9,5 @@ Puertas: develop avanza en fast-forward a un commit con sus checks.
 Abre una tarea con `tc2 new` y trabaja en su rama.
 Guarda cada cambio con `tc2 guardar`.
 Pide la revision con `tc2 review`.
+
+Licencia: MIT.
