@@ -1,0 +1,14 @@
+name: carril
+on:
+  pull_request_target:
+    branches: [develop, main]
+    types: [opened, synchronize, reopened]
+permissions: {}
+jobs:
+  carril:
+    permissions: { contents: read, actions: read, checks: write }
+    uses: charliebk/TaskCodeTwo/.github/workflows/carril.yml@ad81e38c9a111e0ca8c95fed6301646a6ca95e3a
+    with:
+      head-sha: ${{ github.event.pull_request.head.sha }}
+      base: ${{ github.event.pull_request.base.ref }}
+      rama: ${{ github.event.pull_request.head.ref }}
