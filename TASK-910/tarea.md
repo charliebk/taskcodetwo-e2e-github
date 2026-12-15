@@ -44,7 +44,11 @@ Que el README indique la licencia del proyecto
 
 ## Resultado
 
-<obligatoria al cerrar: que se hizo, divergencias con el plan, hallazgos no corregidos y por que>
+# Resultado TASK-910
+
+Hecho: anadida al final de README.md la linea "Licencia: MIT.".
+No hecho: no se creo fichero LICENSE (fuera del alcance de la tarea).
+Hallazgos de revision: ninguno registrado por el agente.
 
 ## Transiciones
 
