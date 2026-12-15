@@ -7,3 +7,4 @@ eventos:
   - {"evento":"empezada","fecha":"2026-12-15T22:55:19Z","id":"TASK-911"}
   - {"evento":"integrada","fecha":"2026-12-15T22:59:26Z","id":"TASK-911","sha":"ce37ed43eebde46d890f9367fd2ec9101a8f635b","pr":40}
   - {"evento":"empezada","fecha":"2026-12-15T23:00:00Z","id":"TASK-912"}
+  - {"evento":"integrada","fecha":"2026-12-15T23:03:50Z","id":"TASK-912","sha":"1ba9c75b107413653cbdd37cca11b9d3061a23be","pr":41}
