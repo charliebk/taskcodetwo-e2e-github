@@ -4,3 +4,4 @@ desde: "ddf02415e7119941080731e660ff0aa8b13779e9"
 tareas: ["TASK-905","TASK-906"]
 eventos:
   - {"evento":"lanzado","fecha":"2026-12-15T18:29:43Z"}
+  - {"evento":"empezada","fecha":"2026-12-15T18:29:56Z","id":"TASK-905"}
