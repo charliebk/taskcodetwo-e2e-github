@@ -7,17 +7,17 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: "funcionalidad"
-estado: "en-diseno"
+estado: "en-curso"
 motivo: null
 plan_aprobado: true
 rama: "feature/task-910-anadir-al-readme-una-linea-con-la"
-asignado_a: null
+asignado_a: {id: 11063961, login: "charliebk"}
 roles:
   diseno: {modelo: "sonnet", skills: [], regla: null, agentes: ["taskcode-plugin:brainstorm-arquitectura"], reglas: ["M04", "S02"], inventario: "8f056f3e9953", catalogo: "d9bb852737b6"}
   implementacion: {modelo: "sonnet", skills: [], regla: null, reglas: ["M04"], inventario: "8f056f3e9953", catalogo: "d9bb852737b6"}
   revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
 estimacion:
-  calculada: "2026-12-15T21:04:32Z"
+  calculada: "2026-12-15T21:05:52Z"
   nivel: "sin-datos"
   n: 0
   por_fase: null
@@ -52,3 +52,4 @@ Que el README indique la licencia del proyecto
 |---|---|---|---|---|
 | 2026-12-15T21:04:40Z | plan | automatico | agente | 0.1.0-rc.1 |
 | 2026-12-15T21:05:30Z | approve | automatico | persona | 0.1.0-rc.1 |
+| 2026-12-15T21:05:52Z | start | automatico | agente | 0.1.0-rc.1 |
