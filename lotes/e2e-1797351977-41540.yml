@@ -1,0 +1,6 @@
+# Diario del lote e2e-1797351977-41540 (tc2 lote, F4-7)
+nombre: "e2e-1797351977-41540"
+desde: "ddf02415e7119941080731e660ff0aa8b13779e9"
+tareas: ["TASK-901","TASK-902"]
+eventos:
+  - {"evento":"lanzado","fecha":"2026-12-15T16:26:32Z"}
