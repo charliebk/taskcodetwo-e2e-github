@@ -29,6 +29,7 @@ tokens_revision: null
 creado: "2026-12-15"
 actualizado: "2026-12-15"
 dependencias: ["TASK-917"]
+base: "lote/e2e-1797377431-36892"
 ---
 ## Objetivo
 
