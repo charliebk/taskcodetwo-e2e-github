@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "tarea": "TASK-908",
+  "pr": 34,
+  "sha": "b8c19e86642b31e00b70796d966e51ae63351dc0",
+  "conclusion": "success",
+  "veredicto": "verde",
+  "ronda": 1,
+  "criticos": 0,
+  "importantes": 0,
+  "menores": 0,
+  "nuevos": 0,
+  "persisten": 0,
+  "cerrados": 0,
+  "resumen": "**Veredicto: verde** (conclusion success). Sin hallazgos CRITICOS ni IMPORTANTES abiertos.\n\nRonda 1 (completa): 0 nuevos, 0 persisten, 0 cerrados.\n\nAbiertos: 0 CRITICO, 0 IMPORTANTE, 0 MENOR; rechazados: 0; revisoras: 1, incompletas: 0.\n\n| revisora | aceptados | rechazados | respuesta |\n|---|---|---|---|\n| taskcodetwo:code-quality-reviewer | 0 | 0 | valida |\n\nSeleccion y estado de cada revisora:\n\n- revisoras=taskcodetwo:code-quality-reviewer agentes=general-purpose modelo=sonnet modelo-api=claude-sonnet-5-5 reglas=M02,S09,S12 avisos= carril=fix complejidad=trivial informe=verde informe-de=run-49623430528 ronda=1 modo=completa\n- preparar=success consultar=success\n- taskcodetwo\\:code-quality-reviewer: ok tokens=2+601; hallazgos ok revisora=taskcodetwo:code-quality-reviewer aceptados=0 rechazados=0 motivos= informe=leido\n",
+  "aceptados": []
+}
