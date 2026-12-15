@@ -9,7 +9,7 @@ complejidad: null
 carril: "funcionalidad"
 estado: "en-diseno"
 motivo: null
-plan_aprobado: false
+plan_aprobado: true
 rama: "feature/task-910-anadir-al-readme-una-linea-con-la"
 asignado_a: null
 roles:
@@ -51,3 +51,4 @@ Que el README indique la licencia del proyecto
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
 | 2026-12-15T21:04:40Z | plan | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-15T21:05:30Z | approve | automatico | persona | 0.1.0-rc.1 |
