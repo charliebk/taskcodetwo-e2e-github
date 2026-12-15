@@ -6,15 +6,15 @@ tipo: "fix"
 sprint: 0
 etiquetas: []
 complejidad: null
-carril: null
-estado: "planificada"
+carril: "fix"
+estado: "en-diseno"
 motivo: null
 plan_aprobado: false
 rama: "fix/task-905-lote-e2e-a-1797359364-44536"
 asignado_a: null
 roles:
-  diseno: {modelo: null, skills: [], regla: null}
-  implementacion: {modelo: "sonnet", skills: [], regla: null}
+  diseno: {modelo: "sonnet", skills: [], regla: null, agentes: ["taskcode-plugin:brainstorm-arquitectura"], reglas: ["M02", "S02"], inventario: "5cc368bdabc1", catalogo: "d9bb852737b6"}
+  implementacion: {modelo: "sonnet", skills: [], regla: null, reglas: ["M02"], inventario: "5cc368bdabc1", catalogo: "d9bb852737b6"}
   revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
 estimacion:
   calculada: "2026-12-15T18:29:28Z"
@@ -51,3 +51,4 @@ Dejar una nota del lote E2E de TASK-196b
 
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
+| 2026-12-15T18:30:02Z | plan | automatico | agente | 0.1.0-rc.1 |
