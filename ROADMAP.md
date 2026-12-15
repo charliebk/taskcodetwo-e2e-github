@@ -14,8 +14,8 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
-- **En marcha:** TASK-002 (en curso), TASK-005 (en revisión), TASK-905 (en curso), TASK-907 (en revisión), TASK-908 (en revisión), TASK-909 (en revisión)
-- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904, TASK-906, TASK-910
+- **En marcha:** TASK-002 (en curso), TASK-005 (en revisión), TASK-905 (en curso), TASK-907 (en revisión), TASK-908 (en revisión), TASK-909 (en revisión), TASK-910 (en diseño)
+- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904, TASK-906
 
 ## En curso
 
@@ -23,6 +23,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 |---|---|---|---|---|
 | TASK-002 | Alta a 1797147784-46152 | @charliebk | H0 | — |
 | TASK-905 | Lote E2E a 1797359364-44536 | @charliebk | H0 | — |
+| TASK-910 | Anadir al README una linea con la licencia del proyecto | — | H0 | — |
 
 ## En revisión
 
@@ -53,7 +54,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | 12 | TASK-907 | Lote E2E a 1797361319-49292 | — | en revisión | @charliebk |
 | 13 | TASK-908 | Lote E2E b 1797361319-49292 | — | en revisión | @charliebk |
 | 14 | TASK-909 | Anadir seccion Como contribuir al README | — | en revisión | @charliebk |
-| 15 | TASK-910 | Anadir al README una linea con la licencia del proyecto | — | lista para empezar | — |
+| 15 | TASK-910 | Anadir al README una linea con la licencia del proyecto | — | en diseño | — |
 
 ```mermaid
 flowchart TD
@@ -71,7 +72,7 @@ flowchart TD
   T907["TASK-907 · Lote E2E a 1797361319-49292"]:::marcha
   T908["TASK-908 · Lote E2E b 1797361319-49292"]:::marcha
   T909["TASK-909 · Anadir seccion Como contribuir al README"]:::marcha
-  T910["TASK-910 · Anadir al README una linea con la licencia del proyecto"]:::lista
+  T910["TASK-910 · Anadir al README una linea con la licencia del proyecto"]:::marcha
   classDef lista fill:#d4f7d4,stroke:#2e7d32
   classDef marcha fill:#d6e9ff,stroke:#1565c0
 ```
