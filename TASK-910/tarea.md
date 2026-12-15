@@ -7,7 +7,7 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: "funcionalidad"
-estado: "en-revision"
+estado: "terminada"
 motivo: null
 plan_aprobado: true
 rama: "feature/task-910-anadir-al-readme-una-linea-con-la"
@@ -50,6 +50,10 @@ Hecho: anadida al final de README.md la linea "Licencia: MIT.".
 No hecho: no se creo fichero LICENSE (fuera del alcance de la tarea).
 Hallazgos de revision: ninguno registrado por el agente.
 
+## Duracion
+
+motivo: sin-cifras
+
 ## Transiciones
 
 | fecha | fase | modo | decidido_por | version |
@@ -58,3 +62,4 @@ Hallazgos de revision: ninguno registrado por el agente.
 | 2026-12-15T21:05:30Z | approve | automatico | persona | 0.1.0-rc.1 |
 | 2026-12-15T21:05:52Z | start | automatico | agente | 0.1.0-rc.1 |
 | 2026-12-15T21:06:02Z | review | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-15T21:10:01Z | finish | automatico | persona | 0.1.0-rc.1 |
