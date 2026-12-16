@@ -11,3 +11,4 @@ eventos:
   - {"evento":"empezada","fecha":"2026-12-16T02:40:41Z","id":"TASK-921"}
   - {"evento":"apartada","fecha":"2026-12-16T02:45:03Z","id":"TASK-921","motivo":"verificacion-en-rojo"}
   - {"evento":"apartada","fecha":"2026-12-16T02:45:03Z","id":"TASK-922","motivo":"depende-de-apartada"}
+  - {"evento":"pr-final","fecha":"2026-12-16T02:45:36Z","pr":51}
