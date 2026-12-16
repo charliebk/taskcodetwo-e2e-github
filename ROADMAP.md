@@ -42,7 +42,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 
 ## H0 — Primer hito
 
-1 de 26 terminadas.
+1 de 27 terminadas.
 
 | Paso | Tarea | Título | Depende de | Estado | Con quién |
 |---|---|---|---|---|---|
@@ -71,6 +71,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | 24 | TASK-919 | Lote E2E A 1797388275-19048 | — | lista para empezar | — |
 | 25 | TASK-920 | Lote E2E B 1797388275-19048 | — | lista para empezar | — |
 | 26 | TASK-921 | Lote E2E R roja 1797388275-19048 | — | lista para empezar | — |
+| 27 | TASK-922 | Lote E2E D depende de R 1797388275-19048 | TASK-921 | espera a TASK-921 | — |
 
 ```mermaid
 flowchart TD
@@ -99,8 +100,10 @@ flowchart TD
   T919["TASK-919 · Lote E2E A 1797388275-19048"]:::lista
   T920["TASK-920 · Lote E2E B 1797388275-19048"]:::lista
   T921["TASK-921 · Lote E2E R roja 1797388275-19048"]:::lista
+  T922["TASK-922 · Lote E2E D depende de R 1797388275-19048"]:::espera
   T913 --> T914
   T917 --> T918
+  T921 --> T922
   classDef lista fill:#d4f7d4,stroke:#2e7d32
   classDef marcha fill:#d6e9ff,stroke:#1565c0
   classDef espera fill:#f3f3f3,stroke:#888888
