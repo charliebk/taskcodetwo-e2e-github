@@ -14,8 +14,8 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
-- **En marcha:** TASK-002 (en curso), TASK-005 (en revisión), TASK-905 (en curso), TASK-907 (en revisión), TASK-908 (en revisión), TASK-909 (en revisión), TASK-911 (en revisión), TASK-912 (en revisión), TASK-913 (en revisión), TASK-915 (en revisión), TASK-916 (en revisión), TASK-917 (en revisión), TASK-918 (en revisión)
-- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904, TASK-906, TASK-919, TASK-920, TASK-921
+- **En marcha:** TASK-002 (en curso), TASK-005 (en revisión), TASK-905 (en curso), TASK-907 (en revisión), TASK-908 (en revisión), TASK-909 (en revisión), TASK-911 (en revisión), TASK-912 (en revisión), TASK-913 (en revisión), TASK-915 (en revisión), TASK-916 (en revisión), TASK-917 (en revisión), TASK-918 (en revisión), TASK-919 (en diseño)
+- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904, TASK-906, TASK-920, TASK-921
 
 ## En curso
 
@@ -23,6 +23,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 |---|---|---|---|---|
 | TASK-002 | Alta a 1797147784-46152 | @charliebk | H0 | — |
 | TASK-905 | Lote E2E a 1797359364-44536 | @charliebk | H0 | — |
+| TASK-919 | Lote E2E A 1797388275-19048 | — | H0 | — |
 
 ## En revisión
 
@@ -68,7 +69,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | 21 | TASK-916 | Lote E2E B 1797377431-36892 | — | en revisión | @charliebk |
 | 22 | TASK-917 | Lote E2E R roja 1797377431-36892 | — | en revisión | @charliebk |
 | 23 | TASK-918 | Lote E2E D depende de R 1797377431-36892 | TASK-917 | en revisión | @charliebk |
-| 24 | TASK-919 | Lote E2E A 1797388275-19048 | — | lista para empezar | — |
+| 24 | TASK-919 | Lote E2E A 1797388275-19048 | — | en diseño | — |
 | 25 | TASK-920 | Lote E2E B 1797388275-19048 | — | lista para empezar | — |
 | 26 | TASK-921 | Lote E2E R roja 1797388275-19048 | — | lista para empezar | — |
 | 27 | TASK-922 | Lote E2E D depende de R 1797388275-19048 | TASK-921 | espera a TASK-921 | — |
@@ -97,7 +98,7 @@ flowchart TD
   T916["TASK-916 · Lote E2E B 1797377431-36892"]:::marcha
   T917["TASK-917 · Lote E2E R roja 1797377431-36892"]:::marcha
   T918["TASK-918 · Lote E2E D depende de R 1797377431-36892"]:::marcha
-  T919["TASK-919 · Lote E2E A 1797388275-19048"]:::lista
+  T919["TASK-919 · Lote E2E A 1797388275-19048"]:::marcha
   T920["TASK-920 · Lote E2E B 1797388275-19048"]:::lista
   T921["TASK-921 · Lote E2E R roja 1797388275-19048"]:::lista
   T922["TASK-922 · Lote E2E D depende de R 1797388275-19048"]:::espera
