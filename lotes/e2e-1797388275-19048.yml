@@ -9,3 +9,5 @@ eventos:
   - {"evento":"empezada","fecha":"2026-12-16T02:36:22Z","id":"TASK-920"}
   - {"evento":"integrada","fecha":"2026-12-16T02:40:07Z","id":"TASK-920","sha":"5b6a9718522aa0247d688896396c0ef81906a8ff","pr":49}
   - {"evento":"empezada","fecha":"2026-12-16T02:40:41Z","id":"TASK-921"}
+  - {"evento":"apartada","fecha":"2026-12-16T02:45:03Z","id":"TASK-921","motivo":"verificacion-en-rojo"}
+  - {"evento":"apartada","fecha":"2026-12-16T02:45:03Z","id":"TASK-922","motivo":"depende-de-apartada"}
