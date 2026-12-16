@@ -7,7 +7,7 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: "fix"
-estado: "en-curso"
+estado: "en-revision"
 motivo: null
 plan_aprobado: false
 rama: "fix/task-920-lote-e2e-b-1797388275-19048"
@@ -15,7 +15,7 @@ asignado_a: {id: 11063961, login: "charliebk"}
 roles:
   diseno: {modelo: "sonnet", skills: [], regla: null, agentes: ["taskcode-plugin:brainstorm-arquitectura"], reglas: ["M02", "S02"], inventario: "5cc368bdabc1", catalogo: "d9bb852737b6"}
   implementacion: {modelo: "sonnet", skills: [], regla: null, reglas: ["M02"], inventario: "5cc368bdabc1", catalogo: "d9bb852737b6"}
-  revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
+  revision: {agente: "general-purpose", modelo: "sonnet", skills: [], regla: null, reglas: ["M02", "S09", "S12", "S14"], avisos: ["no-instalado:taskcodetwo:code-quality-reviewer"]}
 estimacion:
   calculada: "2026-12-16T02:36:52Z"
   nivel: "sin-datos"
@@ -53,3 +53,4 @@ Dejar una nota del lote E2E
 |---|---|---|---|---|
 | 2026-12-16T02:36:32Z | plan | automatico | agente | 0.1.0-rc.1 |
 | 2026-12-16T02:36:52Z | start | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-16T02:37:09Z | review | automatico | agente | 0.1.0-rc.1 |
