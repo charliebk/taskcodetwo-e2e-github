@@ -14,3 +14,5 @@ Licencia: MIT.
 
 Prueba de carril por workflow_run (TASK-255).
 Segunda pasada sin la politica 33943 (TASK-255).
+
+Prueba varias bases (TASK-255 ronda 2).
