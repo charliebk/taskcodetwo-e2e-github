@@ -1,14 +1,31 @@
 name: carril
 on:
-  pull_request_target:
-    branches: [develop, main]
-    types: [opened, synchronize, reopened]
+  workflow_run:
+    workflows: [verificacion]
+    types: [completed]
 permissions: {}
 jobs:
+  base-unica:
+    # Los PR de forks llegan sin pull_requests: sin carril.
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.pull_requests[0] != null
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Una sola base
+        env:
+          PRS: ${{ toJSON(github.event.workflow_run.pull_requests) }}
+        run: |
+          # Un SHA con PR a bases distintas no recibe carril: falla cerrado.
+          n=$(printf '%s' "$PRS" | jq -r '[.[].base.ref] | unique | length')
+          if [ "$n" != "1" ]; then
+            echo "::error::el SHA tiene PR a mas de una base: sin carril"
+            exit 1
+          fi
   carril:
+    needs: base-unica
     permissions: { contents: read, actions: read, checks: write }
     uses: charliebk/TaskCodeTwo/.github/workflows/carril.yml@ad81e38c9a111e0ca8c95fed6301646a6ca95e3a
     with:
-      head-sha: ${{ github.event.pull_request.head.sha }}
-      base: ${{ github.event.pull_request.base.ref }}
-      rama: ${{ github.event.pull_request.head.ref }}
+      head-sha: ${{ github.event.workflow_run.head_sha }}
+      base: ${{ github.event.workflow_run.pull_requests[0].base.ref }}
+      rama: ${{ github.event.workflow_run.head_branch }}
