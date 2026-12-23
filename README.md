@@ -11,3 +11,5 @@ Guarda cada cambio con `tc2 guardar`.
 Pide la revision con `tc2 review`.
 
 Licencia: MIT.
+
+Prueba de carril por workflow_run (TASK-255).
