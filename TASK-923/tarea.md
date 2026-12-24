@@ -7,8 +7,8 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: "funcionalidad"
-estado: "en-diseno"
-motivo: null
+estado: "descartada"
+motivo: "tarea de prueba del E2E de la TASK-236 de TaskCodeTwo; prueba terminada"
 plan_aprobado: true
 rama: "feature/task-923-prueba-e2e-carril-task-236"
 asignado_a: null
@@ -52,3 +52,4 @@ Comprobar que el check carril da rojo sin plan aprobado y verde con el
 |---|---|---|---|---|
 | 2026-12-24T14:46:26Z | plan | automatico | agente | 0.1.0-rc.1 |
 | 2026-12-24T15:06:50Z | approve | automatico | persona | 0.1.0-rc.1 |
+| 2026-12-24T15:22:13Z | descartar | automatico | agente | 0.1.0-rc.1 |
