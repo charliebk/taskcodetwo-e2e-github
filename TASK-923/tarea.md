@@ -9,7 +9,7 @@ complejidad: null
 carril: "funcionalidad"
 estado: "en-diseno"
 motivo: null
-plan_aprobado: false
+plan_aprobado: true
 rama: "feature/task-923-prueba-e2e-carril-task-236"
 asignado_a: null
 roles:
@@ -51,3 +51,4 @@ Comprobar que el check carril da rojo sin plan aprobado y verde con el
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
 | 2026-12-24T14:46:26Z | plan | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-24T15:06:50Z | approve | automatico | persona | 0.1.0-rc.1 |
