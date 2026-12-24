@@ -9,7 +9,7 @@ complejidad: null
 carril: "funcionalidad"
 estado: "en-diseno"
 motivo: null
-plan_aprobado: false
+plan_aprobado: true
 rama: "hotfix/task-924-prueba-e2e-hotfix-task-237"
 asignado_a: null
 roles:
@@ -51,3 +51,4 @@ Comprobar que el check carril de un hotfix a main exige revision-ia verde
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
 | 2026-12-24T19:17:53Z | plan | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-24T19:20:01Z | approve | automatico | persona | 0.1.0-rc.1 |
