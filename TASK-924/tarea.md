@@ -7,8 +7,8 @@ sprint: 0
 etiquetas: []
 complejidad: null
 carril: "funcionalidad"
-estado: "en-diseno"
-motivo: null
+estado: "descartada"
+motivo: "tarea de prueba del E2E de la TASK-237 de TaskCodeTwo; prueba terminada"
 plan_aprobado: true
 rama: "hotfix/task-924-prueba-e2e-hotfix-task-237"
 asignado_a: null
@@ -52,3 +52,4 @@ Comprobar que el check carril de un hotfix a main exige revision-ia verde
 |---|---|---|---|---|
 | 2026-12-24T19:17:53Z | plan | automatico | agente | 0.1.0-rc.1 |
 | 2026-12-24T19:20:01Z | approve | automatico | persona | 0.1.0-rc.1 |
+| 2026-12-24T19:28:27Z | descartar | automatico | agente | 0.1.0-rc.1 |
