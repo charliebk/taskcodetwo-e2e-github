@@ -1,13 +1,85 @@
 name: carril
 on:
   workflow_run:
-    workflows: [verificacion]
+    workflows: [verificacion, revision-ia]
     types: [completed]
 permissions: {}
 jobs:
+  pr-de-revision:
+    # Camino de revision-ia: su run no trae el PR (es un workflow_run con el
+    # head de la rama por defecto). El PR sale de la API: solo enruta.
+    if: github.event.workflow_run.name == 'revision-ia' && github.event.workflow_run.event == 'workflow_run'
+    runs-on: ubuntu-latest
+    permissions: { pull-requests: read, checks: read }
+    outputs:
+      head-sha: ${{ steps.pr.outputs.head-sha }}
+      base: ${{ steps.pr.outputs.base }}
+      rama: ${{ steps.pr.outputs.rama }}
+      pr: ${{ steps.pr.outputs.pr }}
+      prs: ${{ steps.pr.outputs.prs }}
+    steps:
+      - name: PR del run de revision-ia
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SERVIDOR: ${{ github.server_url }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          # Casa el run con el head cuyo check revision-ia lo enlaza
+          # (details_url); nunca usa el head ni la rama del evento.
+          if ! [[ "$RUN_ID" =~ ^[0-9]+$ ]]; then
+            echo "::error::carril: RUN_ID no valido; no se enruta"
+            exit 0
+          fi
+          url="$SERVIDOR/$REPO/actions/runs/$RUN_ID"
+          prs=$(gh api --method GET "repos/$REPO/pulls" -f state=open -f per_page=100)
+          if [ "$(printf '%s' "$prs" | jq 'length')" -ge 100 ]; then
+            echo "::error::carril: 100 PR abiertos o mas; no se enruta"
+            exit 0
+          fi
+          # Solo PR a main desde el propio repo: un PR de fork con el mismo
+          # SHA no elige la rama ni el numero (head.repo null tampoco cuenta).
+          internos=$(printf '%s' "$prs" | jq -c --arg r "$REPO" '[.[] | select(.base.ref == "main" and .head.repo.full_name == $r)]')
+          casados=()
+          for sha in $(printf '%s' "$internos" | jq -r '[.[].head.sha] | unique | .[]'); do
+            if ! [[ "$sha" =~ ^[0-9a-f]{40}$ ]]; then continue; fi
+            checks=$(gh api --method GET "repos/$REPO/commits/$sha/check-runs" -f check_name=revision-ia -f filter=all -f per_page=100)
+            if printf '%s' "$checks" | jq -e --arg u "$url" 'any(.check_runs[]; .details_url == $u)' > /dev/null; then
+              casados+=("$sha")
+            fi
+          done
+          if [ "${#casados[@]}" -ne 1 ]; then
+            echo "carril: ${#casados[@]} heads casan con el run $RUN_ID; no se enruta"
+            exit 0
+          fi
+          sha=${casados[0]}
+          # Un solo PR interno a main con ese head; con dos, no se enruta.
+          if [ "$(printf '%s' "$internos" | jq --arg s "$sha" '[.[] | select(.head.sha == $s)] | length')" -ne 1 ]; then
+            echo "carril: mas de un PR a main con el head $sha; no se enruta"
+            exit 0
+          fi
+          pr=$(printf '%s' "$internos" | jq -c --arg s "$sha" '[.[] | select(.head.sha == $s)][0]')
+          numero=$(printf '%s' "$pr" | jq -r '.number')
+          rama=$(printf '%s' "$pr" | jq -r '.head.ref')
+          if ! [[ "$numero" =~ ^[1-9][0-9]*$ ]] || ! [[ "$rama" =~ ^[A-Za-z0-9._/-]+$ ]]; then
+            echo "::error::carril: numero o rama del PR no validos; no se enruta"
+            exit 0
+          fi
+          todos=$(printf '%s' "$prs" | jq -c --arg s "$sha" '[.[] | select(.head.sha == $s) | {number, base: {ref: .base.ref}}]')
+          echo "carril: el run $RUN_ID es del PR $numero ($sha)"
+          {
+            echo "head-sha=$sha"
+            echo "base=main"
+            echo "rama=$rama"
+            echo "pr=$numero"
+            echo "prs=$todos"
+          } >> "$GITHUB_OUTPUT"
   base-unica:
+    needs: pr-de-revision
     # Forks y runs sin PR tambien pasan: carril los publica en rojo.
-    if: github.event.workflow_run.event == 'pull_request'
+    if: ${{ !cancelled() && (github.event.workflow_run.event == 'pull_request' || needs.pr-de-revision.outputs.head-sha != '') }}
     runs-on: ubuntu-latest
     permissions: {}
     outputs:
@@ -16,8 +88,8 @@ jobs:
       - name: Una sola base
         id: base
         env:
-          PRS: ${{ toJSON(github.event.workflow_run.pull_requests) }}
-          HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
+          PRS: ${{ needs.pr-de-revision.outputs.head-sha != '' && needs.pr-de-revision.outputs.prs || toJSON(github.event.workflow_run.pull_requests) }}
+          HEAD_REPO: ${{ needs.pr-de-revision.outputs.head-sha != '' && github.repository || github.event.workflow_run.head_repository.full_name }}
           REPO: ${{ github.repository }}
         run: |
           set -eu
@@ -33,10 +105,22 @@ jobs:
   carril:
     needs: base-unica
     if: ${{ !cancelled() && github.event.workflow_run.event == 'pull_request' }}
-    permissions: { contents: read, actions: read, checks: write }
-    uses: charliebk/TaskCodeTwo/.github/workflows/carril.yml@9a2c19f2cdecf9e9cafe2127ab1ef5c69d3bb378
+    permissions: { contents: read, actions: read, checks: write, pull-requests: read }
+    uses: charliebk/TaskCodeTwo/.github/workflows/carril.yml@60e397f62e225bfa661c3bbaf07f73b2c38dbf2b
     with:
       head-sha: ${{ github.event.workflow_run.head_sha }}
       base: ${{ github.event.workflow_run.pull_requests[0].base.ref }}
       rama: ${{ github.event.workflow_run.head_branch }}
+      pr: ${{ github.event.workflow_run.pull_requests[0].number }}
+      motivo-rojo: ${{ needs.base-unica.result != 'success' && 'base-unica-caida' || needs.base-unica.outputs.motivo }}
+  carril-revision:
+    needs: [pr-de-revision, base-unica]
+    if: ${{ !cancelled() && needs.pr-de-revision.outputs.head-sha != '' }}
+    permissions: { contents: read, actions: read, checks: write, pull-requests: read }
+    uses: charliebk/TaskCodeTwo/.github/workflows/carril.yml@60e397f62e225bfa661c3bbaf07f73b2c38dbf2b
+    with:
+      head-sha: ${{ needs.pr-de-revision.outputs.head-sha }}
+      base: ${{ needs.pr-de-revision.outputs.base }}
+      rama: ${{ needs.pr-de-revision.outputs.rama }}
+      pr: ${{ needs.pr-de-revision.outputs.pr }}
       motivo-rojo: ${{ needs.base-unica.result != 'success' && 'base-unica-caida' || needs.base-unica.outputs.motivo }}
