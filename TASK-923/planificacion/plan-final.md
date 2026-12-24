@@ -1,29 +1,15 @@
-# Plan — TASK-923: Prueba E2E carril TASK-236
+# Plan - TASK-923: prueba E2E del carril (TASK-236)
 
-(Lo consolida el unificador a partir de 2 roles: arquitectura, riesgos; los desacuerdos se senalan, no se promedian.)
+## Enfoque
 
-## Enfoque propuesto
+Anadir la nota e2e/carril-236.md. Sirve para comprobar que el check carril da rojo sin plan aprobado y verde con el.
 
-Duracion estimada: N min
-
-
-## Reutilizacion (Regla 4D)
-
-<lo que ya existe y se reutiliza (fichero:linea y sus usos) y lo que se crea nuevo, con el motivo de no reutilizar lo que hay>
-
-## Desacuerdos entre roles, y como se resuelven
-
-
-## Riesgos aceptados y que los contiene
-
+Duracion estimada: 10 min
 
 ## Plan de pruebas
 
-Tests nuevos por criterio (presupuesto de 1 a 3 por criterio; si se pasa, el motivo):
+- Criterio 1: 1 comprobacion, que el fichero existe en la rama. Sin tests pesados.
 
+## Riesgos
 
-## Lo que necesita decision de una persona
-
-
-## Troceo
-
+Ninguno: no toca .github/. El PR se cierra sin integrar.
