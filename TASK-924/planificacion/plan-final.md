@@ -1,29 +1,19 @@
-# Plan — TASK-924: Prueba E2E hotfix TASK-237
+# Plan - TASK-924: prueba E2E hotfix del carril (TASK-237)
 
-(Lo consolida el unificador a partir de 2 roles: arquitectura, riesgos; los desacuerdos se senalan, no se promedian.)
+## Enfoque
 
-## Enfoque propuesto
+Anadir la nota e2e/carril-237.md en un hotfix a main. Sirve para comprobar que el check carril exige revision-ia verde.
 
-Duracion estimada: N min
-
-
-## Reutilizacion (Regla 4D)
-
-<lo que ya existe y se reutiliza (fichero:linea y sus usos) y lo que se crea nuevo, con el motivo de no reutilizar lo que hay>
-
-## Desacuerdos entre roles, y como se resuelven
-
-
-## Riesgos aceptados y que los contiene
-
+Duracion estimada: 10 min
 
 ## Plan de pruebas
 
-Tests nuevos por criterio (presupuesto de 1 a 3 por criterio; si se pasa, el motivo):
+- Criterio 1: 1 comprobacion, que el fichero existe en la rama. Sin tests pesados.
 
+## Riesgos
 
-## Lo que necesita decision de una persona
+Ninguno: no toca .github/. El PR se cierra sin integrar.
 
+## Reutilizacion (Regla 4D)
 
-## Troceo
-
+No se reutiliza ningun helper, funcion ni script: la tarea solo anade una nota de texto, e2e/carril-237.md, sin codigo. Es nueva porque no hay nota del carril de hotfix que ampliar.
