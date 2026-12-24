@@ -13,3 +13,7 @@ Duracion estimada: 10 min
 ## Riesgos
 
 Ninguno: no toca .github/. El PR se cierra sin integrar.
+
+## Reutilizacion (Regla 4D)
+
+No se reutiliza ningun helper, funcion ni script: la tarea solo anade una nota de texto, e2e/carril-236.md, sin codigo. Se crea nueva porque no hay nota del carril que ampliar: en el repo solo estan README.md y scripts/verificar.sh, y ninguno trata del carril.
