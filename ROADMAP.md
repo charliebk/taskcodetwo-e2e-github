@@ -15,7 +15,7 @@ Un `### Hn — título` por hito (n es el campo `sprint` de sus tareas), en el o
 Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depende y, a igualdad, va primero la del hito anterior (en el orden de los `### Hn — título` de la zona manual) y luego la de número menor. tc2 lo regenera en cada cambio de la rama de estado; solo la zona manual se edita a mano.
 
 - **En marcha:** TASK-002 (en curso), TASK-005 (en revisión), TASK-905 (en curso), TASK-907 (en revisión), TASK-908 (en revisión), TASK-909 (en revisión), TASK-911 (en revisión), TASK-912 (en revisión), TASK-913 (en revisión), TASK-915 (en revisión), TASK-916 (en revisión), TASK-917 (en revisión), TASK-918 (en revisión), TASK-919 (en revisión), TASK-920 (en revisión), TASK-921 (en revisión), TASK-926 (en diseño)
-- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904, TASK-906, TASK-925
+- **Listas para empezar:** TASK-001, TASK-003, TASK-004, TASK-901, TASK-902, TASK-903, TASK-904, TASK-906, TASK-925, TASK-927
 
 ## En curso
 
@@ -46,7 +46,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 
 ## H0 — Primer hito
 
-1 de 29 terminadas.
+1 de 30 terminadas.
 
 | Paso | Tarea | Título | Depende de | Estado | Con quién |
 |---|---|---|---|---|---|
@@ -78,6 +78,7 @@ Orden en que se hacen las tareas: ninguna va antes que aquellas de las que depen
 | 27 | TASK-922 | Lote E2E D depende de R 1797388275-19048 | TASK-921 | espera a TASK-921 | — |
 | 28 | TASK-925 | Prueba manual Hello TASK-245 | — | lista para empezar | — |
 | 29 | TASK-926 | Prueba Hello approve TASK-245 | — | en diseño | — |
+| 30 | TASK-927 | Prueba Hello cancelar TASK-245 | — | lista para empezar | — |
 
 ```mermaid
 flowchart TD
@@ -109,6 +110,7 @@ flowchart TD
   T922["TASK-922 · Lote E2E D depende de R 1797388275-19048"]:::espera
   T925["TASK-925 · Prueba manual Hello TASK-245"]:::lista
   T926["TASK-926 · Prueba Hello approve TASK-245"]:::marcha
+  T927["TASK-927 · Prueba Hello cancelar TASK-245"]:::lista
   T913 --> T914
   T917 --> T918
   T921 --> T922
