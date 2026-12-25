@@ -1,0 +1,52 @@
+---
+formato: 2
+id: "TASK-928"
+titulo: "Prueba Hello cancelar 2 TASK-245"
+tipo: "feature"
+sprint: 0
+etiquetas: []
+complejidad: null
+carril: null
+estado: "planificada"
+motivo: null
+plan_aprobado: false
+rama: "feature/task-928-prueba-hello-cancelar-2-task-245"
+asignado_a: null
+roles:
+  diseno: {modelo: null, skills: [], regla: null}
+  implementacion: {modelo: "sonnet", skills: [], regla: null}
+  revision: {agente: "general-purpose", modelo: null, skills: [], regla: null}
+estimacion:
+  calculada: "2026-12-25T19:44:15Z"
+  nivel: "sin-datos"
+  n: 1
+  por_fase: null
+  total: null
+  agente: null
+tokens_diseno: null
+tokens_implementacion: null
+tokens_revision: null
+creado: "2026-12-25"
+actualizado: "2026-12-25"
+dependencias: []
+---
+## Objetivo
+
+Tarea en approve para probar cancelar y caducidad del dialogo de Hello (TASK-245).
+
+## Criterios de aceptacion
+
+- [ ] approve --confirmar so cancelado no escribe nada en la rama de estado
+
+## Escenarios
+
+<opcional: 1. **Dado** <estado>, **cuando** <accion>, **entonces** <resultado>>
+
+## Resultado
+
+<obligatoria al cerrar: que se hizo, divergencias con el plan, hallazgos no corregidos y por que>
+
+## Transiciones
+
+| fecha | fase | modo | decidido_por | version |
+|---|---|---|---|---|
