@@ -9,7 +9,7 @@ complejidad: null
 carril: "funcionalidad"
 estado: "en-diseno"
 motivo: null
-plan_aprobado: false
+plan_aprobado: true
 rama: "feature/task-926-prueba-hello-approve-task-245"
 asignado_a: null
 roles:
@@ -51,3 +51,4 @@ Tener una tarea en approve para probar tc2 approve --confirmar so con Windows He
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
 | 2026-12-25T18:57:53Z | plan | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-25T18:58:55Z | approve | automatico | persona | 0.1.0-rc.1 |
