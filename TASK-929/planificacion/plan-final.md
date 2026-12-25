@@ -1,29 +1,31 @@
-# Plan — TASK-929: Prueba Hello sin gesto TASK-245
-
-(Respuesta del unico rol, arquitectura, publicada con tc2 plan guardar; sin unificador: el plan senala lo que el rol no cubrio.)
+﻿# Plan - TASK-929: Prueba Hello approve TASK-245
 
 ## Enfoque propuesto
 
-Duracion estimada: N min
+Tarea de prueba para la parada 2 de la TASK-245. No se implementa nada: se lanza `tc2 approve TASK-929 --confirmar so` desde el agente, sin terminal, y Carlos responde al dialogo de Windows Hello (cancelar, PIN erroneo, dejar caducar y aceptar).
 
+Duracion estimada: 15 min
 
 ## Reutilizacion (Regla 4D)
 
-<lo que ya existe y se reutiliza (fichero:linea y sus usos) y lo que se crea nuevo, con el motivo de no reutilizar lo que hay>
+No se crea codigo: se reutiliza el binario de la rama de la TASK-245 (commit 76bf28e2).
 
-## Lo que el rol no cubrio
+## Desacuerdos entre roles, y como se resuelven
 
+Ninguno.
 
 ## Riesgos aceptados y que los contiene
 
+El approve deja un commit en la rama de estado del repo E2E, que es de pruebas.
 
 ## Plan de pruebas
 
-Tests nuevos por criterio (presupuesto de 1 a 3 por criterio; si se pasa, el motivo):
-
+Tests nuevos por criterio: 0 (prueba manual; el resultado se anota en la TASK-245).
 
 ## Lo que necesita decision de una persona
 
+Nada.
 
 ## Troceo
 
+No aplica: 15 min.
