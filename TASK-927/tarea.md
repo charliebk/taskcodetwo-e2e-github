@@ -9,7 +9,7 @@ complejidad: null
 carril: "funcionalidad"
 estado: "en-diseno"
 motivo: null
-plan_aprobado: false
+plan_aprobado: true
 rama: "feature/task-927-prueba-hello-cancelar-task-245"
 asignado_a: null
 roles:
@@ -51,3 +51,4 @@ Tarea en approve para probar cancelar, PIN erroneo y caducidad del dialogo de He
 | fecha | fase | modo | decidido_por | version |
 |---|---|---|---|---|
 | 2026-12-25T18:59:35Z | plan | automatico | agente | 0.1.0-rc.1 |
+| 2026-12-25T19:43:28Z | approve | automatico | persona | 0.1.0-rc.1 |
